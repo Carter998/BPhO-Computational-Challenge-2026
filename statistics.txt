@@ -1,0 +1,21 @@
+RANDOM WALK SIMULATION RESULTS
+========================================
+Step size: 6.02
+Number of steps: 300
+Number of walkers: 10
+========================================
+
+  SIMULATION STATISTICS
+  ======================================
+  Steps            : 59
+  Step size        : 6.02
+  Walkers          : 10
+  --------------------------------------
+  Mean <R>         : 36.84
+  Mean <R2>        : 1735.67
+  Theoretical <R2> : 2138.95
+  Error            : 18.85%
+  ======================================
+  Status: ○ RUNNING...
+  Error < 2% means simulation matches theory
+        
